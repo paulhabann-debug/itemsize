@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "itemgroesse",
+  "version": "1.1.0",
+  "name": "Item-Größe",
+  "description": "Stellt ein, wie groß Items auf dem Boden angezeigt werden.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.itemgroesse.ItemGroesse"] },
+  "mixins": ["itemgroesse.mixins.json"],
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "fabric-api": "*", "java": ">=25" }
+}

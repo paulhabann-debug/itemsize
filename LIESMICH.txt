@@ -1,0 +1,9 @@
+Item-Größe (Fabric, Minecraft Java 26.4)
+
+Bauen:
+1. JDK 25 und Gradle 9.8.0 installieren.
+2. In diesem Ordner: gradle build
+3. Die Datei build/libs/itemgroesse-1.1.0.jar in den mods-Ordner kopieren.
+
+Spielen: Fabric Loader 0.20.1+ und Fabric API für 26.4 installieren.
+Tasten: K = Menü, G = kleiner, H = größer, J = normal (änderbar unter Steuerung).

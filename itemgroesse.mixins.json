@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.itemgroesse.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ItemEntityRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

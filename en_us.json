@@ -1,0 +1,9 @@
+{
+  "key.category.itemgroesse.main": "Item Size",
+  "key.itemgroesse.smaller": "Smaller items",
+  "key.itemgroesse.bigger": "Bigger items",
+  "key.itemgroesse.reset": "Reset size",
+  "itemgroesse.scale": "Item size: %s %%",
+  "itemgroesse.menu": "Set item size",
+  "key.itemgroesse.menu": "Open menu"
+}
